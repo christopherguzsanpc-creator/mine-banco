@@ -219,31 +219,31 @@
       "notificaciones": [
         {
           "id": 1795825281684849,
-          "leida": false,
+          "leida": true,
           "fecha": 1795825281684,
           "texto": "Su tarjeta de débito MasterCard fue aprobada por Christopher."
         },
         {
           "id": 1795825278206458,
-          "leida": false,
+          "leida": true,
           "fecha": 1795825278206,
           "texto": "Tu solicitud de depositar 70 Bs. fue rechazada por Christopher."
         },
         {
           "id": 1795825128869939,
-          "leida": false,
+          "leida": true,
           "fecha": 1795825128869,
           "texto": "Nueva solicitud de amistad de @marvel12."
         },
         {
           "id": 1795816127966,
-          "leida": false,
+          "leida": true,
           "fecha": 1795816127966,
           "texto": "Recibió +15 PM del bono único de Mine-Games."
         },
         {
           "id": 1795815640185713,
-          "leida": false,
+          "leida": true,
           "fecha": 1795815640185,
           "texto": "Solicitud de tarjeta enviada para aprobación de Christopher."
         },
