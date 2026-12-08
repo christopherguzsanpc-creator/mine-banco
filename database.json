@@ -32,22 +32,7 @@
         "marvel12"
       ],
       "solicitudes_entrantes": [],
-      "historial": [
-        {
-          "fecha": 1795647321189,
-          "tipo": "sys",
-          "titulo": "Ajuste administrativo",
-          "detalle": "Aprobado por Christopher",
-          "monto": "12 PM"
-        },
-        {
-          "fecha": 1795623787463,
-          "tipo": "sys",
-          "titulo": "Apertura de cuenta",
-          "detalle": "Registrada en Mine-Banco",
-          "monto": "0 PM"
-        }
-      ],
+      "historial": [],
       "notificaciones": []
     },
     "kjjj": {
