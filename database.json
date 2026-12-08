@@ -51,13 +51,13 @@
       "notificaciones": [
         {
           "id": 1795818820427685,
-          "leida": false,
+          "leida": true,
           "fecha": 1795818820427,
           "texto": "Nueva solicitud de amistad de @marvel12."
         },
         {
           "id": 1795797308009312,
-          "leida": false,
+          "leida": true,
           "fecha": 1795797308009,
           "texto": "Nueva solicitud de amistad de @kittymiau."
         },
