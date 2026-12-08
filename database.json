@@ -48,44 +48,7 @@
           "monto": "0 PM"
         }
       ],
-      "notificaciones": [
-        {
-          "id": 1795818820427685,
-          "leida": true,
-          "fecha": 1795818820427,
-          "texto": "Nueva solicitud de amistad de @marvel12."
-        },
-        {
-          "id": 1795797308009312,
-          "leida": true,
-          "fecha": 1795797308009,
-          "texto": "Nueva solicitud de amistad de @kittymiau."
-        },
-        {
-          "id": 1795630359798550,
-          "leida": true,
-          "fecha": 1795630359798,
-          "texto": "Nueva solicitud de amistad de @kjjj."
-        },
-        {
-          "id": 1795623829383656,
-          "leida": true,
-          "fecha": 1795623829383,
-          "texto": "Su tarjeta de débito MasterCard fue aprobada por Christopher."
-        },
-        {
-          "id": 1795623809090356,
-          "leida": true,
-          "fecha": 1795623809090,
-          "texto": "Solicitud de tarjeta enviada para aprobación de Christopher."
-        },
-        {
-          "id": 1795623787463522,
-          "leida": true,
-          "fecha": 1795623787463,
-          "texto": "Bienvenido Christopher. Su cuenta fue registrada en Mine-Banco."
-        }
-      ]
+      "notificaciones": []
     },
     "kjjj": {
       "nombre": "Hhh",
