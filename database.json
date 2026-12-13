@@ -375,7 +375,7 @@
       "notificaciones": [
         {
           "id": 1797202694595520,
-          "leida": false,
+          "leida": true,
           "fecha": 1797202694595,
           "texto": "Acreditados +3,2 PM desde Mine-Games."
         },
