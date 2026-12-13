@@ -31,9 +31,18 @@
         "kittymiau",
         "marvel12"
       ],
-      "solicitudes_entrantes": [],
+      "solicitudes_entrantes": [
+        "ender"
+      ],
       "historial": [],
-      "notificaciones": []
+      "notificaciones": [
+        {
+          "id": 1797198327931309,
+          "leida": false,
+          "fecha": 1797198327931,
+          "texto": "Nueva solicitud de amistad de @ender."
+        }
+      ]
     },
     "kjjj": {
       "nombre": "Hhh",
