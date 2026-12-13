@@ -313,7 +313,7 @@
       "notificaciones": [
         {
           "id": 1797198294082819,
-          "leida": false,
+          "leida": true,
           "fecha": 1797198294082,
           "texto": "Bienvenido Ender sam. Su cuenta fue registrada en Mine-Banco."
         }
