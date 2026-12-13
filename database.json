@@ -149,9 +149,7 @@
         "marvel12",
         "ender"
       ],
-      "solicitudes_entrantes": [
-        "ender"
-      ],
+      "solicitudes_entrantes": [],
       "historial": [
         {
           "fecha": 1795816150503,
@@ -373,6 +371,12 @@
         }
       ],
       "notificaciones": [
+        {
+          "id": 1797203025846281,
+          "leida": false,
+          "fecha": 1797203025846,
+          "texto": "@kittymiau aceptó su solicitud de amistad."
+        },
         {
           "id": 1797202694595520,
           "leida": true,
