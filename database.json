@@ -332,7 +332,9 @@
         "intervalo_sync": 60
       },
       "amigos": [],
-      "solicitudes_entrantes": [],
+      "solicitudes_entrantes": [
+        "kittymiau"
+      ],
       "historial": [
         {
           "fecha": 1797198294082,
@@ -343,6 +345,12 @@
         }
       ],
       "notificaciones": [
+        {
+          "id": 1797200932965736,
+          "leida": false,
+          "fecha": 1797200932965,
+          "texto": "Nueva solicitud de amistad de @kittymiau."
+        },
         {
           "id": 1797198675633686,
           "leida": true,
