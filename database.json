@@ -317,7 +317,7 @@
       "nombre": "Ender sam",
       "apellidos": "Gomez",
       "password": "12345",
-      "pesos": 0,
+      "pesos": 15,
       "pm_congelados": 0,
       "en_deuda_comision": false,
       "deudas_bs": 0,
@@ -344,6 +344,13 @@
       "solicitudes_entrantes": [],
       "historial": [
         {
+          "fecha": 1797201137441,
+          "tipo": "in",
+          "titulo": "Bono Mine-Games (+15 PM)",
+          "detalle": "Recompensa única inicial",
+          "monto": "+15 PM"
+        },
+        {
           "fecha": 1797198294082,
           "tipo": "sys",
           "titulo": "Apertura de cuenta",
@@ -352,6 +359,12 @@
         }
       ],
       "notificaciones": [
+        {
+          "id": 1797201137441638,
+          "leida": false,
+          "fecha": 1797201137441,
+          "texto": "Recibió +15 PM del bono único de Mine-Games."
+        },
         {
           "id": 1797200932965736,
           "leida": false,
