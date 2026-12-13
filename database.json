@@ -248,7 +248,9 @@
         "kittymiau",
         "chrispro32"
       ],
-      "solicitudes_entrantes": [],
+      "solicitudes_entrantes": [
+        "ender"
+      ],
       "historial": [
         {
           "fecha": 1795816044646,
@@ -259,6 +261,12 @@
         }
       ],
       "notificaciones": [
+        {
+          "id": 1797198655965623,
+          "leida": false,
+          "fecha": 1797198655965,
+          "texto": "Nueva solicitud de amistad de @ender."
+        },
         {
           "id": 1796739997498285,
           "leida": false,
