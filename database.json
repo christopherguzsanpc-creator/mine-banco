@@ -317,7 +317,7 @@
       "nombre": "Ender sam",
       "apellidos": "Gomez",
       "password": "12345",
-      "pesos": 0,
+      "pesos": 3.2,
       "pm_congelados": 0,
       "en_deuda_comision": false,
       "deudas_bs": 0,
@@ -344,6 +344,13 @@
       "solicitudes_entrantes": [],
       "historial": [
         {
+          "fecha": 1797202694595,
+          "tipo": "in",
+          "titulo": "Cobro desde Mine-Games",
+          "detalle": "Ganancias acumuladas",
+          "monto": "+3,2 PM"
+        },
+        {
           "fecha": 1797201148417,
           "tipo": "out",
           "titulo": "Carga a Mine-Games",
@@ -366,6 +373,12 @@
         }
       ],
       "notificaciones": [
+        {
+          "id": 1797202694595520,
+          "leida": false,
+          "fecha": 1797202694595,
+          "texto": "Acreditados +3,2 PM desde Mine-Games."
+        },
         {
           "id": 1797200932965736,
           "leida": true,
