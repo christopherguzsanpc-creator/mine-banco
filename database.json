@@ -473,7 +473,13 @@
         "fecha": 1796936529148
       }
     ],
-    "ender__kittymiau": []
+    "ender__kittymiau": [
+      {
+        "de": "ender",
+        "texto": "Hola eva cómo estás tu",
+        "fecha": 1797202493995
+      }
+    ]
   },
   "canjes_bs": [],
   "cajero": [],
