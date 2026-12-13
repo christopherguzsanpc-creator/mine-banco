@@ -318,11 +318,11 @@
       "dias_multa_cobrados": 0,
       "baneado": false,
       "tarjeta": {
-        "solicitada": false,
+        "solicitada": true,
         "aprobada": false,
-        "numero": null,
-        "cvv": null,
-        "expiracion": null
+        "numero": "5434771869714056",
+        "cvv": "133",
+        "expiracion": "12/30"
       },
       "opciones": {
         "ocultar_saldo": false,
@@ -343,6 +343,12 @@
         }
       ],
       "notificaciones": [
+        {
+          "id": 1797198675633686,
+          "leida": false,
+          "fecha": 1797198675633,
+          "texto": "Solicitud de tarjeta enviada para aprobación de Christopher."
+        },
         {
           "id": 1797198294082819,
           "leida": true,
