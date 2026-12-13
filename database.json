@@ -146,7 +146,8 @@
       },
       "amigos": [
         "chrispro32",
-        "marvel12"
+        "marvel12",
+        "ender"
       ],
       "solicitudes_entrantes": [
         "ender"
@@ -182,6 +183,12 @@
         }
       ],
       "notificaciones": [
+        {
+          "id": 1797201008286356,
+          "leida": false,
+          "fecha": 1797201008286,
+          "texto": "@ender aceptó su solicitud de amistad."
+        },
         {
           "id": 1797198351965092,
           "leida": false,
@@ -331,10 +338,10 @@
         "tema_oscuro": true,
         "intervalo_sync": 15
       },
-      "amigos": [],
-      "solicitudes_entrantes": [
+      "amigos": [
         "kittymiau"
       ],
+      "solicitudes_entrantes": [],
       "historial": [
         {
           "fecha": 1797198294082,
