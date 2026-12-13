@@ -368,13 +368,13 @@
       "notificaciones": [
         {
           "id": 1797201137441638,
-          "leida": false,
+          "leida": true,
           "fecha": 1797201137441,
           "texto": "Recibió +15 PM del bono único de Mine-Games."
         },
         {
           "id": 1797200932965736,
-          "leida": false,
+          "leida": true,
           "fecha": 1797200932965,
           "texto": "Nueva solicitud de amistad de @kittymiau."
         },
