@@ -345,7 +345,7 @@
       "notificaciones": [
         {
           "id": 1797198675633686,
-          "leida": false,
+          "leida": true,
           "fecha": 1797198675633,
           "texto": "Solicitud de tarjeta enviada para aprobación de Christopher."
         },
