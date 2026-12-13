@@ -141,7 +141,9 @@
         "chrispro32",
         "marvel12"
       ],
-      "solicitudes_entrantes": [],
+      "solicitudes_entrantes": [
+        "ender"
+      ],
       "historial": [
         {
           "fecha": 1795816150503,
@@ -173,6 +175,12 @@
         }
       ],
       "notificaciones": [
+        {
+          "id": 1797198351965092,
+          "leida": false,
+          "fecha": 1797198351965,
+          "texto": "Nueva solicitud de amistad de @ender."
+        },
         {
           "id": 1795825281684849,
           "leida": true,
