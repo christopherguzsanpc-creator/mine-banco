@@ -183,13 +183,13 @@
       "notificaciones": [
         {
           "id": 1797201008286356,
-          "leida": false,
+          "leida": true,
           "fecha": 1797201008286,
           "texto": "@ender aceptó su solicitud de amistad."
         },
         {
           "id": 1797198351965092,
-          "leida": false,
+          "leida": true,
           "fecha": 1797198351965,
           "texto": "Nueva solicitud de amistad de @ender."
         },
