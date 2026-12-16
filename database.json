@@ -5,7 +5,7 @@
       "nombre": "Christopher",
       "apellidos": "Guzmán",
       "password": "Mario.12",
-      "pesos": 12,
+      "pesos": 13,
       "pm_congelados": 0,
       "en_deuda_comision": false,
       "deudas_bs": 0,
@@ -34,8 +34,22 @@
       "solicitudes_entrantes": [
         "ender"
       ],
-      "historial": [],
+      "historial": [
+        {
+          "fecha": 1797453916160,
+          "tipo": "in",
+          "titulo": "Recibido de @ender",
+          "detalle": "Para la luz",
+          "monto": "+1 PM"
+        }
+      ],
       "notificaciones": [
+        {
+          "id": 1797453916161814,
+          "leida": false,
+          "fecha": 1797453916161,
+          "texto": "Transferencia recibida de @ender: +1 PM (Para la luz)."
+        },
         {
           "id": 1797198327931309,
           "leida": false,
@@ -315,11 +329,11 @@
       "nombre": "Ender sam",
       "apellidos": "Gomez",
       "password": "12345",
-      "pesos": 3.2,
+      "pesos": 2.2,
       "pm_congelados": 0,
-      "en_deuda_comision": false,
-      "deudas_bs": 0,
-      "fecha_deuda": null,
+      "en_deuda_comision": true,
+      "deudas_bs": 1,
+      "fecha_deuda": 1797453916159,
       "dias_multa_cobrados": 0,
       "baneado": false,
       "tarjeta": {
@@ -341,6 +355,13 @@
       ],
       "solicitudes_entrantes": [],
       "historial": [
+        {
+          "fecha": 1797453916160,
+          "tipo": "out",
+          "titulo": "Envío a @chrispro32",
+          "detalle": "Para la luz (Comisión Bs.)",
+          "monto": "-1 PM"
+        },
         {
           "fecha": 1797202694595,
           "tipo": "in",
