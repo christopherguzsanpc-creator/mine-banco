@@ -373,7 +373,7 @@
       "notificaciones": [
         {
           "id": 1797203025846281,
-          "leida": false,
+          "leida": true,
           "fecha": 1797203025846,
           "texto": "@kittymiau aceptó su solicitud de amistad."
         },
