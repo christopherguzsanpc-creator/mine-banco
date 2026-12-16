@@ -137,7 +137,7 @@
       "nombre": "Evangeline",
       "apellidos": "Guzmán",
       "password": "2618",
-      "pesos": 0,
+      "pesos": 1,
       "pm_congelados": 0,
       "en_deuda_comision": false,
       "deudas_bs": 0,
@@ -165,6 +165,13 @@
       ],
       "solicitudes_entrantes": [],
       "historial": [
+        {
+          "fecha": 1797454544027,
+          "tipo": "in",
+          "titulo": "Recibido de @ender",
+          "detalle": "La moto",
+          "monto": "+1 PM"
+        },
         {
           "fecha": 1795816150503,
           "tipo": "out",
@@ -195,6 +202,12 @@
         }
       ],
       "notificaciones": [
+        {
+          "id": 1797454544027515,
+          "leida": false,
+          "fecha": 1797454544027,
+          "texto": "Transferencia recibida de @ender: +1 PM (La moto)."
+        },
         {
           "id": 1797201008286356,
           "leida": true,
@@ -329,10 +342,10 @@
       "nombre": "Ender sam",
       "apellidos": "Gomez",
       "password": "12345",
-      "pesos": 2.2,
+      "pesos": 1.2,
       "pm_congelados": 0,
       "en_deuda_comision": true,
-      "deudas_bs": 1,
+      "deudas_bs": 2,
       "fecha_deuda": 1797453916159,
       "dias_multa_cobrados": 0,
       "baneado": false,
@@ -355,6 +368,13 @@
       ],
       "solicitudes_entrantes": [],
       "historial": [
+        {
+          "fecha": 1797454544026,
+          "tipo": "out",
+          "titulo": "Envío a @kittymiau",
+          "detalle": "La moto (Comisión Bs.)",
+          "monto": "-1 PM"
+        },
         {
           "fecha": 1797453916160,
           "tipo": "out",
