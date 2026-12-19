@@ -217,7 +217,7 @@
       "notificaciones": [
         {
           "id": 1797454544027515,
-          "leida": false,
+          "leida": true,
           "fecha": 1797454544027,
           "texto": "Transferencia recibida de @ender: +1 PM (La moto)."
         },
