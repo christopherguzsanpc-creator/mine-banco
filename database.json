@@ -355,7 +355,7 @@
       "nombre": "Ender sam",
       "apellidos": "Gomez",
       "password": "12345",
-      "pesos": 200,
+      "pesos": 400,
       "pm_congelados": 0,
       "en_deuda_comision": true,
       "deudas_bs": 3,
@@ -381,6 +381,13 @@
       ],
       "solicitudes_entrantes": [],
       "historial": [
+        {
+          "fecha": 1797719617151,
+          "tipo": "in",
+          "titulo": "Depósito Cajero aprobado",
+          "detalle": "Aprobado por Christopher: 1 billete(s) de 200 PM",
+          "monto": "+200 PM"
+        },
         {
           "fecha": 1797719612531,
           "tipo": "in",
@@ -460,6 +467,12 @@
         }
       ],
       "notificaciones": [
+        {
+          "id": 1797719617151421,
+          "leida": false,
+          "fecha": 1797719617151,
+          "texto": "Depósito físico de +200 PM verificado y aprobado por Christopher."
+        },
         {
           "id": 1797719612531635,
           "leida": false,
@@ -676,18 +689,10 @@
       "pm": 200,
       "billetes": 1,
       "fecha": 1797603851329
-    },
-    {
-      "id": 1797708882451949,
-      "tipo": "deposito",
-      "user": "ender",
-      "pm": 200,
-      "billetes": 1,
-      "fecha": 1797708882451
     }
   ],
   "bs_canjeados": 0,
-  "pm_fisicos_circulando": 800,
+  "pm_fisicos_circulando": 600,
   "tasa_pm_bs": 5,
   "min_retiro_bs": 20,
   "cofre_real_bs": 0
