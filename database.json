@@ -5,7 +5,7 @@
       "nombre": "Christopher",
       "apellidos": "Guzmán",
       "password": "Mario.12",
-      "pesos": 14.2,
+      "pesos": 15.2,
       "pm_congelados": 0,
       "en_deuda_comision": false,
       "deudas_bs": 0,
@@ -36,6 +36,13 @@
       ],
       "historial": [
         {
+          "fecha": 1797888469161,
+          "tipo": "in",
+          "titulo": "Recibido de @kittymiau",
+          "detalle": "Bro",
+          "monto": "+1 PM"
+        },
+        {
           "fecha": 1797603665275,
           "tipo": "in",
           "titulo": "Recibido de @ender",
@@ -51,6 +58,12 @@
         }
       ],
       "notificaciones": [
+        {
+          "id": 1797888469161196,
+          "leida": false,
+          "fecha": 1797888469161,
+          "texto": "Transferencia recibida de @kittymiau: +1 PM (Bro)."
+        },
         {
           "id": 1797603665275286,
           "leida": false,
@@ -150,11 +163,11 @@
       "nombre": "Evangeline",
       "apellidos": "Guzmán",
       "password": "2618",
-      "pesos": 1,
+      "pesos": 0,
       "pm_congelados": 0,
-      "en_deuda_comision": false,
-      "deudas_bs": 0,
-      "fecha_deuda": null,
+      "en_deuda_comision": true,
+      "deudas_bs": 1,
+      "fecha_deuda": 1797888469161,
       "dias_multa_cobrados": 0,
       "baneado": false,
       "tarjeta": {
@@ -178,6 +191,13 @@
       ],
       "solicitudes_entrantes": [],
       "historial": [
+        {
+          "fecha": 1797888469161,
+          "tipo": "out",
+          "titulo": "Envío a @chrispro32",
+          "detalle": "Bro (Comisión Bs.)",
+          "monto": "-1 PM"
+        },
         {
           "fecha": 1797454544027,
           "tipo": "in",
