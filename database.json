@@ -163,7 +163,7 @@
       "nombre": "Evangeline",
       "apellidos": "Guzmán",
       "password": "2618",
-      "pesos": 0,
+      "pesos": 20,
       "pm_congelados": 0,
       "en_deuda_comision": true,
       "deudas_bs": 1,
@@ -191,6 +191,13 @@
       ],
       "solicitudes_entrantes": [],
       "historial": [
+        {
+          "fecha": 1797976691611,
+          "tipo": "in",
+          "titulo": "Recibido de @ender",
+          "detalle": "Para la luz",
+          "monto": "+20 PM"
+        },
         {
           "fecha": 1797888469161,
           "tipo": "out",
@@ -235,6 +242,12 @@
         }
       ],
       "notificaciones": [
+        {
+          "id": 1797976691611260,
+          "leida": false,
+          "fecha": 1797976691611,
+          "texto": "Transferencia recibida de @ender: +20 PM (Para la luz)."
+        },
         {
           "id": 1797454544027515,
           "leida": true,
@@ -375,11 +388,11 @@
       "nombre": "Ender sam",
       "apellidos": "Gomez",
       "password": "12345",
-      "pesos": 20000,
+      "pesos": 19980,
       "pm_congelados": 0,
-      "en_deuda_comision": false,
-      "deudas_bs": 0,
-      "fecha_deuda": null,
+      "en_deuda_comision": true,
+      "deudas_bs": 1,
+      "fecha_deuda": 1797976691610,
       "dias_multa_cobrados": 0,
       "baneado": false,
       "tarjeta": {
@@ -401,6 +414,13 @@
       ],
       "solicitudes_entrantes": [],
       "historial": [
+        {
+          "fecha": 1797976691610,
+          "tipo": "out",
+          "titulo": "Envío a @kittymiau",
+          "detalle": "Para la luz (Comisión Bs.)",
+          "monto": "-20 PM"
+        },
         {
           "fecha": 1797719652007,
           "tipo": "sys",
