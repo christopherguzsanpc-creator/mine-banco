@@ -179,10 +179,10 @@
       "nombre": "Evangeline",
       "apellidos": "Guzmán",
       "password": "2618",
-      "pesos": 700,
+      "pesos": 699,
       "pm_congelados": 0,
       "en_deuda_comision": true,
-      "deudas_bs": 1,
+      "deudas_bs": 2,
       "fecha_deuda": 1798034164627,
       "dias_multa_cobrados": 0,
       "baneado": false,
@@ -207,6 +207,13 @@
       ],
       "solicitudes_entrantes": [],
       "historial": [
+        {
+          "fecha": 1798034229210,
+          "tipo": "out",
+          "titulo": "Envío a @ender",
+          "detalle": "Transferencia (Comisión Bs.)",
+          "monto": "-1 PM"
+        },
         {
           "fecha": 1798034164628,
           "tipo": "out",
@@ -529,7 +536,7 @@
       "nombre": "Ender sam",
       "apellidos": "Gomez",
       "password": "12345",
-      "pesos": 600,
+      "pesos": 601,
       "pm_congelados": 0,
       "en_deuda_comision": false,
       "deudas_bs": 0,
@@ -556,6 +563,13 @@
       ],
       "solicitudes_entrantes": [],
       "historial": [
+        {
+          "fecha": 1798034229210,
+          "tipo": "in",
+          "titulo": "Recibido de @kittymiau",
+          "detalle": "Transferencia",
+          "monto": "+1 PM"
+        },
         {
           "fecha": 1798034164628,
           "tipo": "in",
@@ -691,6 +705,12 @@
         }
       ],
       "notificaciones": [
+        {
+          "id": 1798034229210290,
+          "leida": false,
+          "fecha": 1798034229211,
+          "texto": "Transferencia recibida de @kittymiau: +1 PM (Transferencia)."
+        },
         {
           "id": 1798034164628599,
           "leida": false,
