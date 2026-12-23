@@ -179,8 +179,8 @@
       "nombre": "Evangeline",
       "apellidos": "Guzmán",
       "password": "2618",
-      "pesos": 600,
-      "pm_congelados": 200,
+      "pesos": 800,
+      "pm_congelados": 0,
       "en_deuda_comision": false,
       "deudas_bs": 0,
       "fecha_deuda": null,
@@ -207,6 +207,13 @@
       ],
       "solicitudes_entrantes": [],
       "historial": [
+        {
+          "fecha": 1797988098399,
+          "tipo": "in",
+          "titulo": "Retiro Cajero rechazado",
+          "detalle": "Devueltos 200 PM",
+          "monto": "+200 PM"
+        },
         {
           "fecha": 1797988095528,
           "tipo": "out",
@@ -321,6 +328,12 @@
         }
       ],
       "notificaciones": [
+        {
+          "id": 1797988098399523,
+          "leida": false,
+          "fecha": 1797988098399,
+          "texto": "Solicitud de retiro físico de 200 PM rechazada por Christopher."
+        },
         {
           "id": 1797988095528347,
           "leida": false,
@@ -928,16 +941,7 @@
     ]
   },
   "canjes_bs": [],
-  "cajero": [
-    {
-      "id": 1797988123920066,
-      "tipo": "retiro",
-      "user": "kittymiau",
-      "pm": 200,
-      "billetes": 1,
-      "fecha": 1797988123920
-    }
-  ],
+  "cajero": [],
   "bs_canjeados": 0,
   "pm_fisicos_circulando": 600,
   "tasa_pm_bs": 5,
