@@ -1,5 +1,5 @@
 {
-  "comisiones_admin_pesos": 30,
+  "comisiones_admin_pesos": 32,
   "usuarios": {
     "chrispro32": {
       "nombre": "Christopher",
@@ -34,6 +34,13 @@
       ],
       "solicitudes_entrantes": [],
       "historial": [
+        {
+          "fecha": 1797987925599,
+          "tipo": "out",
+          "titulo": "Envío a @kittymiau",
+          "detalle": "Transferencia (+2 PM com.)",
+          "monto": "-122 PM"
+        },
         {
           "fecha": 1797987915864,
           "tipo": "out",
@@ -172,7 +179,7 @@
       "nombre": "Evangeline",
       "apellidos": "Guzmán",
       "password": "2618",
-      "pesos": 880,
+      "pesos": 1000,
       "pm_congelados": 0,
       "en_deuda_comision": false,
       "deudas_bs": 0,
@@ -200,6 +207,13 @@
       ],
       "solicitudes_entrantes": [],
       "historial": [
+        {
+          "fecha": 1797987925599,
+          "tipo": "in",
+          "titulo": "Recibido de @chrispro32",
+          "detalle": "Transferencia",
+          "monto": "+120 PM"
+        },
         {
           "fecha": 1797987915864,
           "tipo": "in",
@@ -286,6 +300,12 @@
         }
       ],
       "notificaciones": [
+        {
+          "id": 1797987925599848,
+          "leida": false,
+          "fecha": 1797987925599,
+          "texto": "Transferencia recibida de @chrispro32: +120 PM (Transferencia)."
+        },
         {
           "id": 1797987915864084,
           "leida": false,
