@@ -362,7 +362,7 @@
       "nombre": "Ender sam",
       "apellidos": "Gomez",
       "password": "12345",
-      "pesos": 19980,
+      "pesos": 500,
       "pm_congelados": 0,
       "en_deuda_comision": true,
       "deudas_bs": 1,
@@ -389,6 +389,13 @@
       ],
       "solicitudes_entrantes": [],
       "historial": [
+        {
+          "fecha": 1797987631291,
+          "tipo": "sys",
+          "titulo": "Ajuste administrativo",
+          "detalle": "Aprobado por Christopher",
+          "monto": "500 PM"
+        },
         {
           "fecha": 1797976691610,
           "tipo": "out",
