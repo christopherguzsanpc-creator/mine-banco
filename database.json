@@ -59,25 +59,25 @@
       "notificaciones": [
         {
           "id": 1797888469161196,
-          "leida": false,
+          "leida": true,
           "fecha": 1797888469161,
           "texto": "Transferencia recibida de @kittymiau: +1 PM (Bro)."
         },
         {
           "id": 1797603665275286,
-          "leida": false,
+          "leida": true,
           "fecha": 1797603665275,
           "texto": "Transferencia recibida de @ender: +1,2 PM (Para la luz)."
         },
         {
           "id": 1797453916161814,
-          "leida": false,
+          "leida": true,
           "fecha": 1797453916161,
           "texto": "Transferencia recibida de @ender: +1 PM (Para la luz)."
         },
         {
           "id": 1797198327931309,
-          "leida": false,
+          "leida": true,
           "fecha": 1797198327931,
           "texto": "Nueva solicitud de amistad de @ender."
         }
