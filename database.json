@@ -179,11 +179,11 @@
       "nombre": "Evangeline",
       "apellidos": "Guzmán",
       "password": "2618",
-      "pesos": 800,
+      "pesos": 700,
       "pm_congelados": 0,
-      "en_deuda_comision": false,
-      "deudas_bs": 0,
-      "fecha_deuda": null,
+      "en_deuda_comision": true,
+      "deudas_bs": 1,
+      "fecha_deuda": 1798034164627,
       "dias_multa_cobrados": 0,
       "baneado": false,
       "tarjeta": {
@@ -207,6 +207,13 @@
       ],
       "solicitudes_entrantes": [],
       "historial": [
+        {
+          "fecha": 1798034164628,
+          "tipo": "out",
+          "titulo": "Envío a @ender",
+          "detalle": "Ve el vídeo de Navidad 🎄 (Comisión Bs.)",
+          "monto": "-100 PM"
+        },
         {
           "fecha": 1797988098399,
           "tipo": "in",
@@ -522,7 +529,7 @@
       "nombre": "Ender sam",
       "apellidos": "Gomez",
       "password": "12345",
-      "pesos": 500,
+      "pesos": 600,
       "pm_congelados": 0,
       "en_deuda_comision": false,
       "deudas_bs": 0,
@@ -549,6 +556,13 @@
       ],
       "solicitudes_entrantes": [],
       "historial": [
+        {
+          "fecha": 1798034164628,
+          "tipo": "in",
+          "titulo": "Recibido de @kittymiau",
+          "detalle": "Ve el vídeo de Navidad 🎄",
+          "monto": "+100 PM"
+        },
         {
           "fecha": 1797987643774,
           "tipo": "in",
@@ -677,6 +691,12 @@
         }
       ],
       "notificaciones": [
+        {
+          "id": 1798034164628599,
+          "leida": false,
+          "fecha": 1798034164628,
+          "texto": "Transferencia recibida de @kittymiau: +100 PM (Ve el vídeo de Navidad 🎄)."
+        },
         {
           "id": 1797987643774132,
           "leida": true,
