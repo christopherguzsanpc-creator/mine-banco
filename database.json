@@ -56,26 +56,7 @@
           "monto": "+1 PM"
         }
       ],
-      "notificaciones": [
-        {
-          "id": 1797888469161196,
-          "leida": true,
-          "fecha": 1797888469161,
-          "texto": "Transferencia recibida de @kittymiau: +1 PM (Bro)."
-        },
-        {
-          "id": 1797453916161814,
-          "leida": true,
-          "fecha": 1797453916161,
-          "texto": "Transferencia recibida de @ender: +1 PM (Para la luz)."
-        },
-        {
-          "id": 1797198327931309,
-          "leida": true,
-          "fecha": 1797198327931,
-          "texto": "Nueva solicitud de amistad de @ender."
-        }
-      ]
+      "notificaciones": []
     },
     "kjjj": {
       "nombre": "Hhh",
