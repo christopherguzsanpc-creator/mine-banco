@@ -679,43 +679,43 @@
       "notificaciones": [
         {
           "id": 1797987643774132,
-          "leida": false,
+          "leida": true,
           "fecha": 1797987643774,
           "texto": "Pago en Bs. verificado y aprobado por Christopher. Saldo actualizado a 500 PM."
         },
         {
           "id": 1797987517770030,
-          "leida": false,
+          "leida": true,
           "fecha": 1797987517770,
           "texto": "@chrispro32 aceptó su solicitud de amistad."
         },
         {
           "id": 1797719628600987,
-          "leida": false,
+          "leida": true,
           "fecha": 1797719628600,
           "texto": "Pago en Bs. verificado y aprobado por Christopher. Saldo actualizado a 600 PM."
         },
         {
           "id": 1797719625388657,
-          "leida": false,
+          "leida": true,
           "fecha": 1797719625388,
           "texto": "Su tarjeta de débito MasterCard fue aprobada por Christopher."
         },
         {
           "id": 1797719620880152,
-          "leida": false,
+          "leida": true,
           "fecha": 1797719620880,
           "texto": "Depósito físico de +200 PM verificado y aprobado por Christopher."
         },
         {
           "id": 1797719617151421,
-          "leida": false,
+          "leida": true,
           "fecha": 1797719617151,
           "texto": "Depósito físico de +200 PM verificado y aprobado por Christopher."
         },
         {
           "id": 1797719612531635,
-          "leida": false,
+          "leida": true,
           "fecha": 1797719612531,
           "texto": "Depósito físico de +200 PM verificado y aprobado por Christopher."
         },
