@@ -180,7 +180,7 @@
       "apellidos": "Guzmán",
       "password": "2618",
       "pesos": 600,
-      "pm_congelados": 400,
+      "pm_congelados": 200,
       "en_deuda_comision": false,
       "deudas_bs": 0,
       "fecha_deuda": null,
@@ -207,6 +207,13 @@
       ],
       "solicitudes_entrantes": [],
       "historial": [
+        {
+          "fecha": 1797988095528,
+          "tipo": "out",
+          "titulo": "Retiro Cajero entregado",
+          "detalle": "Aprobado por Christopher: 1 billete(s) de 200 PM",
+          "monto": "-200 PM"
+        },
         {
           "fecha": 1797988123920,
           "tipo": "sys",
@@ -314,6 +321,12 @@
         }
       ],
       "notificaciones": [
+        {
+          "id": 1797988095528347,
+          "leida": false,
+          "fecha": 1797988095528,
+          "texto": "Entrega de 200 PM en billetes físicos aprobada por Christopher."
+        },
         {
           "id": 1797987925599848,
           "leida": false,
@@ -917,14 +930,6 @@
   "canjes_bs": [],
   "cajero": [
     {
-      "id": 1797988055078164,
-      "tipo": "retiro",
-      "user": "kittymiau",
-      "pm": 200,
-      "billetes": 1,
-      "fecha": 1797988055078
-    },
-    {
       "id": 1797988123920066,
       "tipo": "retiro",
       "user": "kittymiau",
@@ -934,7 +939,7 @@
     }
   ],
   "bs_canjeados": 0,
-  "pm_fisicos_circulando": 400,
+  "pm_fisicos_circulando": 600,
   "tasa_pm_bs": 5,
   "min_retiro_bs": 20,
   "cofre_real_bs": 0
