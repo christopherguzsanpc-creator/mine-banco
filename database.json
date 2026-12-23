@@ -29,11 +29,10 @@
       "amigos": [
         "kjjj",
         "kittymiau",
-        "marvel12"
-      ],
-      "solicitudes_entrantes": [
+        "marvel12",
         "ender"
       ],
+      "solicitudes_entrantes": [],
       "historial": [
         {
           "fecha": 1797888469161,
@@ -410,7 +409,8 @@
         "intervalo_sync": 15
       },
       "amigos": [
-        "kittymiau"
+        "kittymiau",
+        "chrispro32"
       ],
       "solicitudes_entrantes": [],
       "historial": [
@@ -528,6 +528,12 @@
         }
       ],
       "notificaciones": [
+        {
+          "id": 1797987517770030,
+          "leida": false,
+          "fecha": 1797987517770,
+          "texto": "@chrispro32 aceptó su solicitud de amistad."
+        },
         {
           "id": 1797719628600987,
           "leida": false,
