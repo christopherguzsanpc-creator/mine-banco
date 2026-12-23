@@ -377,9 +377,9 @@
       "password": "12345",
       "pesos": 500,
       "pm_congelados": 0,
-      "en_deuda_comision": true,
-      "deudas_bs": 1,
-      "fecha_deuda": 1797976691610,
+      "en_deuda_comision": false,
+      "deudas_bs": 0,
+      "fecha_deuda": null,
       "dias_multa_cobrados": 0,
       "baneado": false,
       "tarjeta": {
@@ -402,6 +402,13 @@
       ],
       "solicitudes_entrantes": [],
       "historial": [
+        {
+          "fecha": 1797987643774,
+          "tipo": "in",
+          "titulo": "Pago en Bs. verificado",
+          "detalle": "Aprobado por Christopher — deuda saldada",
+          "monto": "500 PM"
+        },
         {
           "fecha": 1797987631291,
           "tipo": "sys",
@@ -523,6 +530,12 @@
         }
       ],
       "notificaciones": [
+        {
+          "id": 1797987643774132,
+          "leida": false,
+          "fecha": 1797987643774,
+          "texto": "Pago en Bs. verificado y aprobado por Christopher. Saldo actualizado a 500 PM."
+        },
         {
           "id": 1797987517770030,
           "leida": false,
