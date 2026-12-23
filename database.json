@@ -960,11 +960,6 @@
     "ender__kittymiau": [
       {
         "de": "kittymiau",
-        "texto": "Me compraron un resorte arcoiris que se estira y es el ancho de mi mano sabías  Ender",
-        "fecha": 1798044648024
-      },
-      {
-        "de": "kittymiau",
         "texto": "Ojalá te pudiera mandar una foto",
         "fecha": 1798044840026
       },
@@ -1082,6 +1077,11 @@
         "de": "kittymiau",
         "texto": "Escribiendo...",
         "fecha": 1798048458958
+      },
+      {
+        "de": "kittymiau",
+        "texto": "Escribiendo... Escribiendo",
+        "fecha": 1798048634635
       }
     ],
     "chrispro32__ender": [
