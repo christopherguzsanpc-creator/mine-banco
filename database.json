@@ -707,13 +707,13 @@
       "notificaciones": [
         {
           "id": 1798034229210290,
-          "leida": false,
+          "leida": true,
           "fecha": 1798034229211,
           "texto": "Transferencia recibida de @kittymiau: +1 PM (Transferencia)."
         },
         {
           "id": 1798034164628599,
-          "leida": false,
+          "leida": true,
           "fecha": 1798034164628,
           "texto": "Transferencia recibida de @kittymiau: +100 PM (Ve el vídeo de Navidad 🎄)."
         },
