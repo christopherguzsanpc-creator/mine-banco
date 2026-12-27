@@ -960,11 +960,6 @@
     "ender__kittymiau": [
       {
         "de": "kittymiau",
-        "texto": "...",
-        "fecha": 1798045048599
-      },
-      {
-        "de": "kittymiau",
         "texto": "Chamo",
         "fecha": 1798045069228
       },
@@ -1082,6 +1077,11 @@
         "de": "ender",
         "texto": "Entonces Eva calmate Eva por favor",
         "fecha": 1798156220562
+      },
+      {
+        "de": "kittymiau",
+        "texto": "Hola ender",
+        "fecha": 1798401764030
       }
     ],
     "chrispro32__ender": [
