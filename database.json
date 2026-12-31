@@ -823,7 +823,7 @@
       "nombre": "ADAN",
       "apellidos": "MORENO",
       "password": "rismarmoreno",
-      "pesos": 0,
+      "pesos": 15,
       "pm_congelados": 0,
       "en_deuda_comision": false,
       "deudas_bs": 0,
@@ -848,6 +848,13 @@
       "solicitudes_entrantes": [],
       "historial": [
         {
+          "fecha": 1798751617270,
+          "tipo": "in",
+          "titulo": "Bono Mine-Games (+15 PM)",
+          "detalle": "Recompensa única inicial",
+          "monto": "+15 PM"
+        },
+        {
           "fecha": 1798751487126,
           "tipo": "sys",
           "titulo": "Apertura de cuenta",
@@ -856,6 +863,12 @@
         }
       ],
       "notificaciones": [
+        {
+          "id": 1798751617270919,
+          "leida": false,
+          "fecha": 1798751617270,
+          "texto": "Recibió +15 PM del bono único de Mine-Games."
+        },
         {
           "id": 1798751549132587,
           "leida": false,
