@@ -248,7 +248,9 @@
         "marvel12",
         "ender"
       ],
-      "solicitudes_entrantes": [],
+      "solicitudes_entrantes": [
+        "aden"
+      ],
       "historial": [
         {
           "fecha": 1798034229210,
@@ -385,6 +387,12 @@
         }
       ],
       "notificaciones": [
+        {
+          "id": 1798751703876938,
+          "leida": false,
+          "fecha": 1798751703876,
+          "texto": "Nueva solicitud de amistad de @aden."
+        },
         {
           "id": 1797988098399523,
           "leida": false,
