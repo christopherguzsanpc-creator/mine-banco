@@ -846,7 +846,7 @@
       "nombre": "ADAN",
       "apellidos": "MORENO",
       "password": "rismarmoreno",
-      "pesos": 100,
+      "pesos": 400,
       "pm_congelados": 0,
       "en_deuda_comision": false,
       "deudas_bs": 0,
@@ -870,6 +870,13 @@
       "amigos": [],
       "solicitudes_entrantes": [],
       "historial": [
+        {
+          "fecha": 1798751948842,
+          "tipo": "sys",
+          "titulo": "Ajuste administrativo",
+          "detalle": "Aprobado por Christopher",
+          "monto": "400 PM"
+        },
         {
           "fecha": 1798751934825,
           "tipo": "sys",
