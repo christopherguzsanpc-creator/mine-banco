@@ -855,7 +855,7 @@
       "baneado": false,
       "tarjeta": {
         "solicitada": true,
-        "aprobada": false,
+        "aprobada": true,
         "numero": "5513164889996792",
         "cvv": "549",
         "expiracion": "12/30"
@@ -893,6 +893,12 @@
         }
       ],
       "notificaciones": [
+        {
+          "id": 1798751915405571,
+          "leida": false,
+          "fecha": 1798751915405,
+          "texto": "Su tarjeta de débito MasterCard fue aprobada por Christopher."
+        },
         {
           "id": 1798751617270919,
           "leida": true,
