@@ -858,7 +858,7 @@
       "notificaciones": [
         {
           "id": 1798751487126269,
-          "leida": false,
+          "leida": true,
           "fecha": 1798751487126,
           "texto": "Bienvenido ADAN. Su cuenta fue registrada en Mine-Banco."
         }
