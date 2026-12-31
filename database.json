@@ -895,13 +895,13 @@
       "notificaciones": [
         {
           "id": 1798751617270919,
-          "leida": false,
+          "leida": true,
           "fecha": 1798751617270,
           "texto": "Recibió +15 PM del bono único de Mine-Games."
         },
         {
           "id": 1798751549132587,
-          "leida": false,
+          "leida": true,
           "fecha": 1798751549132,
           "texto": "Solicitud de tarjeta enviada para aprobación de Christopher."
         },
