@@ -5,7 +5,7 @@
       "nombre": "Christopher",
       "apellidos": "Guzmán",
       "password": "Mario.12",
-      "pesos": 1e+23,
+      "pesos": 833.33,
       "pm_congelados": 0,
       "en_deuda_comision": false,
       "deudas_bs": 0,
@@ -34,6 +34,13 @@
       ],
       "solicitudes_entrantes": [],
       "historial": [
+        {
+          "fecha": 1798751487127,
+          "tipo": "sys",
+          "titulo": "Ajuste anti-inflación",
+          "detalle": "Límite aprobado por Christopher: 833,33 PM",
+          "monto": "-100.000.000.000.000.000.000.000 PM"
+        },
         {
           "fecha": 1798741055188,
           "tipo": "out",
@@ -112,7 +119,14 @@
           "monto": "+1 PM"
         }
       ],
-      "notificaciones": []
+      "notificaciones": [
+        {
+          "id": 1798751487127549,
+          "leida": false,
+          "fecha": 1798751487127,
+          "texto": "Ajuste anti-inflación por nuevo registro: límite actualizado a 833,33 PM (-100.000.000.000.000.000.000.000 PM)."
+        }
+      ]
     },
     "kjjj": {
       "nombre": "Hhh",
@@ -802,6 +816,51 @@
           "leida": true,
           "fecha": 1797198294082,
           "texto": "Bienvenido Ender sam. Su cuenta fue registrada en Mine-Banco."
+        }
+      ]
+    },
+    "aden": {
+      "nombre": "ADAN",
+      "apellidos": "MORENO",
+      "password": "rismarmoreno",
+      "pesos": 0,
+      "pm_congelados": 0,
+      "en_deuda_comision": false,
+      "deudas_bs": 0,
+      "fecha_deuda": null,
+      "dias_multa_cobrados": 0,
+      "baneado": false,
+      "tarjeta": {
+        "solicitada": false,
+        "aprobada": false,
+        "numero": null,
+        "cvv": null,
+        "expiracion": null
+      },
+      "opciones": {
+        "ocultar_saldo": false,
+        "tarjeta_congelada": false,
+        "recibir_solicitudes": true,
+        "tema_oscuro": false,
+        "intervalo_sync": 60
+      },
+      "amigos": [],
+      "solicitudes_entrantes": [],
+      "historial": [
+        {
+          "fecha": 1798751487126,
+          "tipo": "sys",
+          "titulo": "Apertura de cuenta",
+          "detalle": "Registrada en Mine-Banco",
+          "monto": "0 PM"
+        }
+      ],
+      "notificaciones": [
+        {
+          "id": 1798751487126269,
+          "leida": false,
+          "fecha": 1798751487126,
+          "texto": "Bienvenido ADAN. Su cuenta fue registrada en Mine-Banco."
         }
       ]
     }
