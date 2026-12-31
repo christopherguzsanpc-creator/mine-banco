@@ -35,6 +35,13 @@
       "solicitudes_entrantes": [],
       "historial": [
         {
+          "fecha": 1798741055188,
+          "tipo": "out",
+          "titulo": "Carga a Mine-Games",
+          "detalle": "Transferido a Bolsa de Juego",
+          "monto": "-45 PM"
+        },
+        {
           "fecha": 1798741048136,
           "tipo": "out",
           "titulo": "Carga a Mine-Games",
