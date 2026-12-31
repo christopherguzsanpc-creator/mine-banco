@@ -167,7 +167,8 @@
       "solicitudes_entrantes": [
         "chrispro32",
         "kittymiau",
-        "ender"
+        "ender",
+        "aden"
       ],
       "historial": [
         {
@@ -179,6 +180,12 @@
         }
       ],
       "notificaciones": [
+        {
+          "id": 1798751701118842,
+          "leida": false,
+          "fecha": 1798751701118,
+          "texto": "Nueva solicitud de amistad de @aden."
+        },
         {
           "id": 1797198658804291,
           "leida": false,
